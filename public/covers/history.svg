@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#5c4923"/>
+  <rect x="20" y="20" width="360" height="210" fill="none" stroke="#dbc89d" stroke-width="2" rx="8"/>
+  <path d="M168 136h64M176 92v44M200 92v44M224 92v44M164 92l36-22 36 22z" fill="none" stroke="#f7f0df" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="200" y="185" text-anchor="middle" fill="#f7f0df" font-family="Georgia, serif" font-size="20" letter-spacing="2">HISTORY</text>
+</svg>
