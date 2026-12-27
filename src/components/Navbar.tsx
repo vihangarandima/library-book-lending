@@ -26,10 +26,7 @@ export function Navbar() {
       <div className="container">
         <nav className="navbar" aria-label="Main navigation">
           <Link to="/" className="brand" onClick={closeMenu}>
-            <span className="brand-mark" aria-hidden="true">
-              S
-            </span>
-            <span>ShelfSpace</span>
+            ShelfSpace
           </Link>
 
           <button

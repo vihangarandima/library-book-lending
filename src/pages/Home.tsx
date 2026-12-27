@@ -13,19 +13,17 @@ export function Home() {
   return (
     <div>
       <section className="hero" aria-labelledby="hero-heading">
-        <span className="hero-eyebrow">ShelfSpace Community Library</span>
-        <h1 id="hero-heading">Browse, borrow and manage library books with ease</h1>
+        <h1 id="hero-heading">ShelfSpace Library</h1>
         <p>
-          Explore our curated catalogue across technology, design, science, history,
-          fiction, and biography. Sign in to borrow books, add new titles, or update
-          existing records.
+          Browse books by category, check available copies, and sign in to borrow, add,
+          edit, or delete records in the catalogue.
         </p>
         <div className="hero-actions">
           <Link to="/books" className="btn btn-primary">
-            Browse catalogue
+            Browse Books
           </Link>
           <Link to="/my-loans" className="btn btn-secondary">
-            View my loans
+            My Loans
           </Link>
         </div>
       </section>
